@@ -1,8 +1,9 @@
 <h1 align="center">Cesar Camacho Duran</h1>
 
 <p align="center">
-  <strong>Desarrollador fullstack</strong> · TypeScript, Next.js, Fastify, PostgreSQL<br>
-  Pruebas, integración continua y seguridad desde el diseño · Santa Cruz de la Sierra, Bolivia
+  <strong>Pentester</strong> · desarrollador fullstack<br>
+  Seguridad ofensiva y defensiva con base de ingeniería: Rust, Python, TypeScript y PostgreSQL<br>
+  Santa Cruz de la Sierra, Bolivia
 </p>
 
 <p align="center">
@@ -13,9 +14,28 @@
 
 ---
 
-## Qué construyo
+## Enfoque
 
-Aplicaciones web completas: esquema de base de datos, permisos en el servidor, interfaz y despliegue. Lo que me distingue no es el framework, sino lo que queda detrás: una garantía en la base de datos, una prueba que la demuestra y un pipeline que la vigila.
+Me dedico al **pentesting** y lo construyo desde la ingeniería: herramientas propias en Rust y Python, análisis de enlaces y tráfico, y la misma disciplina de siempre — pruebas, integración continua y garantías que no dependen de la buena voluntad de nadie. El desarrollo fullstack es la base: entiendo el dato, los permisos y el despliegue porque los construí.
+
+## Seguridad
+
+### [analizador-phishing](https://github.com/runer0101/analizador-phishing) — analiza enlaces sin visitarlos
+
+Lee el enlace **como texto** y devuelve un veredicto de riesgo con el motivo de cada señal: once señales que incluyen typosquatting de marcas, dominios con «@» y comparación carácter a carácter con el sitio oficial.
+`Rust sin dependencias externas · WebAssembly en el navegador · CI · MIT` · [demo](https://runer0101.github.io/analizador-phishing/)
+
+### [honeypot-casero](https://github.com/runer0101/honeypot-casero) — una trampa que registra al atacante
+
+Trampa SSH y web de login en loopback: graba en JSONL cada intento, cada credencial y cada orden, con guardas de alcance para laboratorios autorizados.
+`Rust sin dependencias externas · JSONL · CI · MIT`
+
+### [apunte-htb-academy](https://github.com/runer0101/apunte-htb-academy) — apuntes de HTB Academy en español
+
+Portal de estudio de los módulos de HTB Academy: cada pregunta del quiz en inglés, con su traducción, la respuesta y la explicación técnica de por qué es correcta.
+`HTML/CSS/JS estático · sin build · GitHub Pages` · [ver la página](https://runer0101.github.io/apunte-htb-academy/)
+
+## Desarrollo fullstack
 
 ### [Event-Roll](https://github.com/runer0101/Event-Roll) — control de acceso en vivo para eventos
 
@@ -36,6 +56,9 @@ Resuelve las corrientes y verifica la ley de tensiones malla por malla, con el c
 
 Cada área empieza por lo que uso a diario; debajo queda lo que he trabajado sin ser mi centro.
 
+**Seguridad y pentesting** — Especialidad: **OWASP Top 10**, **análisis de phishing** y **honeypots**
+También he trabajado con: autorización por rol y por inquilino · auditoría de dependencias · revisión con informe de severidad · contraseñas y sesiones · validación en el servidor · Linux · documentación de laboratorio (HTB Academy)
+
 **Frontend** — Especialidad: **Next.js** y **Vue.js**
 También he trabajado con: TypeScript · React · JavaScript · Tailwind · Vite · HTML/CSS
 
@@ -51,15 +74,13 @@ También he trabajado con: Linux · Nginx · Git · Vercel · Render · fundamen
 **Pruebas** — Especialidad: **Vitest** y **Playwright**
 También he trabajado con: PHPUnit · cargo test
 
-**Seguridad** — Especialidad: **OWASP Top 10** y **autorización por rol y por inquilino**
-También he trabajado con: auditoría de dependencias · revisión con informe de severidad · contraseñas y sesiones · validación en el servidor
-
 ## Cómo trabajo
 
 - **Pruebas primero** cuando el comportamiento cambia; sin rojo observado no hay verde creíble.
 - **La garantía vive en el dato, no en el código**: restricciones, claves y permisos en la base de datos.
 - **Nada se declara que no se pueda sostener**: cada cifra de estos repositorios sale de su propio CI.
+- **Alcance antes que herramienta**: en seguridad, permiso escrito, límites claros y registro de lo hecho.
 
 ---
 
-<sub>Fullstack developer based in Santa Cruz de la Sierra, Bolivia. I build web applications end to end, with database-enforced guarantees, tests and CI — not with promises in the README.</sub>
+<sub>Pentester and fullstack developer based in Santa Cruz de la Sierra, Bolivia. I build security tools in Rust and Python, and web applications end to end, with database-enforced guarantees, tests and CI — not with promises in the README.</sub>
