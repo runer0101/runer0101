@@ -1,7 +1,7 @@
 <h1 align="center">Cesar Camacho Duran</h1>
 
 <p align="center">
-  <strong>Desarrollador fullstack · Seguridad</strong><br>
+  <strong>Desarrollador fullstack · Seguridad de aplicaciones (AppSec)</strong><br>
   Rust · Python · TypeScript · PostgreSQL · Santa Cruz de la Sierra, Bolivia
 </p>
 
@@ -15,8 +15,8 @@
 
 ## Seguridad
 
-- **[analizador-phishing](https://github.com/runer0101/analizador-phishing)** — analiza enlaces de phishing como texto, sin visitarlos: 11 señales y demo en WebAssembly. `Rust sin dependencias` · [demo](https://runer0101.github.io/analizador-phishing/)
-- **[honeypot-casero](https://github.com/runer0101/honeypot-casero)** — trampa SSH y web en loopback que registra cada intento y cada orden en JSONL. `Rust sin dependencias`
+- **[analizador-phishing](https://github.com/runer0101/analizador-phishing)** — analiza enlaces de phishing como texto, sin visitarlos: 11 señales y demo en WebAssembly. Su inspector dinámico sigue redirecciones dentro de una jaula que bloquea redes privadas y metadatos de nube (SSRF). Evaluación publicada con OpenPhish y Umbrella, y modelo de amenazas. `Rust sin dependencias` · [demo](https://runer0101.github.io/analizador-phishing/)
+- **[honeypot-casero](https://github.com/runer0101/honeypot-casero)** — trampa SSH y web en loopback que registra cada intento y cada orden en JSONL, con topes de memoria y de conexiones simultáneas. Modelo de amenazas y registro de decisiones. `Rust sin dependencias`
 - **[apunte-htb-academy](https://github.com/runer0101/apunte-htb-academy)** — apuntes propios en español de módulos de HTB Academy, sección por sección. `HTML/CSS/JS · GitHub Pages` · [ver](https://runer0101.github.io/apunte-htb-academy/)
 
 ## Desarrollo fullstack
@@ -36,4 +36,4 @@
 - La garantía vive en el dato, no en el código.
 - Nada se declara que no se pueda sostener: cada cifra sale del CI.
 
-<sub>Fullstack developer focused on security. Web applications end to end and security tools in Rust and Python, with database-enforced guarantees, tests and CI.</sub>
+<sub>Fullstack developer focused on application security (AppSec). Web applications end to end and security tools in Rust and Python, with database-enforced guarantees, tests and CI.</sub>
