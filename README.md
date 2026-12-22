@@ -1,8 +1,8 @@
 <h1 align="center">Cesar Camacho Duran</h1>
 
 <p align="center">
-  <strong>Pentester</strong> · desarrollador fullstack<br>
-  Seguridad ofensiva y defensiva con base de ingeniería: Rust, Python, TypeScript y PostgreSQL<br>
+  <strong>Desarrollador fullstack · Seguridad</strong><br>
+  Desarrollo web de punta a punta y especialidad en seguridad: Rust, Python, TypeScript y PostgreSQL<br>
   Santa Cruz de la Sierra, Bolivia
 </p>
 
@@ -16,7 +16,7 @@
 
 ## Enfoque
 
-Me dedico al **pentesting** y lo construyo desde la ingeniería: herramientas propias en Rust y Python, análisis de enlaces y tráfico, y la misma disciplina de siempre — pruebas, integración continua y garantías que no dependen de la buena voluntad de nadie. El desarrollo fullstack es la base: entiendo el dato, los permisos y el despliegue porque los construí.
+Mi especialidad es la **seguridad** y la aplico desde la ingeniería: herramientas propias en Rust y Python, análisis de enlaces y tráfico, y la misma disciplina de siempre — pruebas, integración continua y garantías que no dependen de la buena voluntad de nadie. El desarrollo fullstack es la base: entiendo el dato, los permisos y el despliegue porque los construí.
 
 ## Seguridad
 
@@ -40,7 +40,7 @@ Portal de estudio de los módulos de HTB Academy: cada pregunta del quiz en ingl
 ### [Event-Roll](https://github.com/runer0101/Event-Roll) — control de acceso en vivo para eventos
 
 Importación de invitados desde Excel, un código por ayudante con permisos individuales y marcado de entradas en tiempo real. **El check-in es atómico**: dos guardias sobre el mismo invitado producen una sola entrada, garantizado por la base de datos y no por el código de la aplicación.
-`Next.js 16 · Prisma · PostgreSQL · 54 pruebas · CI con typecheck, lint y e2e` · [demo](https://event-roll.vercel.app)
+`Next.js 16 · Prisma · PostgreSQL · 153 pruebas (142 unitarias + 11 e2e) · CI con typecheck, lint y e2e` · [demo](https://event-roll.vercel.app)
 
 ### [canchas-api](https://github.com/runer0101/canchas-api) — reservas que no pueden solaparse
 
@@ -83,4 +83,4 @@ También he trabajado con: PHPUnit · cargo test
 
 ---
 
-<sub>Pentester and fullstack developer based in Santa Cruz de la Sierra, Bolivia. I build security tools in Rust and Python, and web applications end to end, with database-enforced guarantees, tests and CI — not with promises in the README.</sub>
+<sub>Fullstack developer focused on security based in Santa Cruz de la Sierra, Bolivia. I build web applications end to end and security tools in Rust and Python, with database-enforced guarantees, tests and CI — not with promises in the README.</sub>
